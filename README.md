@@ -1,7 +1,7 @@
 # 📊 Myntra Business Insights Dashboard
 
 <p align="center">
-  <img src="images/myntra-banner.png" alt="Myntra Dashboard Banner" width="800"/>
+  <img src="https://github.com/1608Suraj/Sources/blob/main/logo-myntra.png" alt="Myntra Dashboard Banner" width="800"/>
 </p>
 
 ## 🔹 Project Overview
